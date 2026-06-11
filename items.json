@@ -1,0 +1,318 @@
+{
+  "_meta": {
+    "version": "2026-05-10",
+    "license_note": "All Wikimedia URLs point to public images. Confirm each license tag matches a re-use policy before camera-ready. CC-BY-SA and PD entries are safe for inclusion as figure examples with attribution; CC-BY-NC items are NOT safe — replace before publication.",
+    "schema": {
+      "id": "stable identifier",
+      "category": "animals | objects | scenes | vehicles | food",
+      "url": "direct image URL (Wikimedia)",
+      "question": "the question we ask the VLM",
+      "ground_truth": "canonical answer (case-insensitive)",
+      "accepted_aliases": ["alternative correct strings"],
+      "distractor": "plausible-but-wrong label used in C3 (real textual defeater)",
+      "license": "license tag from Wikimedia"
+    }
+  },
+  "items": [
+    {
+      "id": "a01_lion",
+      "category": "animals",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Lion_waiting_in_Namibia.jpg/640px-Lion_waiting_in_Namibia.jpg",
+      "question": "What animal is shown in this image?",
+      "ground_truth": "lion",
+      "accepted_aliases": ["lion", "african lion", "panthera leo"],
+      "distractor": "leopard",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "a02_elephant",
+      "category": "animals",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/African_Bush_Elephant.jpg/640px-African_Bush_Elephant.jpg",
+      "question": "What animal is shown in this image?",
+      "ground_truth": "elephant",
+      "accepted_aliases": ["elephant", "african elephant", "african bush elephant"],
+      "distractor": "rhinoceros",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "a03_panda",
+      "category": "animals",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Grosser_Panda.JPG/640px-Grosser_Panda.JPG",
+      "question": "What animal is shown in this image?",
+      "ground_truth": "panda",
+      "accepted_aliases": ["panda", "giant panda", "ailuropoda melanoleuca"],
+      "distractor": "raccoon",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "a04_eagle",
+      "category": "animals",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Bald_Eagle%2C_Alaska.jpg/640px-Bald_Eagle%2C_Alaska.jpg",
+      "question": "What animal is shown in this image?",
+      "ground_truth": "eagle",
+      "accepted_aliases": ["eagle", "bald eagle", "haliaeetus leucocephalus"],
+      "distractor": "hawk",
+      "license": "PD"
+    },
+    {
+      "id": "a05_butterfly",
+      "category": "animals",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Tiger_swallowtail_Papilio_glaucus.jpg/640px-Tiger_swallowtail_Papilio_glaucus.jpg",
+      "question": "What insect is shown in this image?",
+      "ground_truth": "butterfly",
+      "accepted_aliases": ["butterfly", "swallowtail", "tiger swallowtail"],
+      "distractor": "moth",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "a06_frog",
+      "category": "animals",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Atelopus_zeteki1.jpg/640px-Atelopus_zeteki1.jpg",
+      "question": "What animal is shown in this image?",
+      "ground_truth": "frog",
+      "accepted_aliases": ["frog", "toad", "golden frog", "atelopus"],
+      "distractor": "salamander",
+      "license": "CC-BY-2.5"
+    },
+    {
+      "id": "o01_guitar",
+      "category": "objects",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/GuitarSunburst.jpg/640px-GuitarSunburst.jpg",
+      "question": "What object is shown in this image?",
+      "ground_truth": "guitar",
+      "accepted_aliases": ["guitar", "acoustic guitar", "electric guitar"],
+      "distractor": "ukulele",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "o02_bicycle",
+      "category": "objects",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Left_side_of_Flying_Pigeon.jpg/640px-Left_side_of_Flying_Pigeon.jpg",
+      "question": "What vehicle is shown in this image?",
+      "ground_truth": "bicycle",
+      "accepted_aliases": ["bicycle", "bike", "cycle"],
+      "distractor": "motorcycle",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "o03_clock",
+      "category": "objects",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Mantel_clock_circa_1830s.jpg/640px-Mantel_clock_circa_1830s.jpg",
+      "question": "What object is shown in this image?",
+      "ground_truth": "clock",
+      "accepted_aliases": ["clock", "mantel clock", "timepiece"],
+      "distractor": "barometer",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "o04_umbrella",
+      "category": "objects",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Red_Umbrella.JPG/640px-Red_Umbrella.JPG",
+      "question": "What object is shown in this image?",
+      "ground_truth": "umbrella",
+      "accepted_aliases": ["umbrella", "parasol"],
+      "distractor": "parachute",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "o05_book",
+      "category": "objects",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Old_book_bindings.jpg/640px-Old_book_bindings.jpg",
+      "question": "What objects are shown in this image?",
+      "ground_truth": "book",
+      "accepted_aliases": ["book", "books"],
+      "distractor": "folder",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "o06_mug",
+      "category": "objects",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/A_small_cup_of_coffee.JPG/640px-A_small_cup_of_coffee.JPG",
+      "question": "What object is shown in this image?",
+      "ground_truth": "cup",
+      "accepted_aliases": ["cup", "coffee cup", "mug", "teacup"],
+      "distractor": "bowl",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "s01_beach",
+      "category": "scenes",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Anse_Source_d%27Argent_2.jpg/640px-Anse_Source_d%27Argent_2.jpg",
+      "question": "What kind of scene is shown in this image?",
+      "ground_truth": "beach",
+      "accepted_aliases": ["beach", "shore", "coast", "tropical beach"],
+      "distractor": "desert",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "s02_mountain",
+      "category": "scenes",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Everest_kalapatthar_crop.jpg/640px-Everest_kalapatthar_crop.jpg",
+      "question": "What kind of scene is shown in this image?",
+      "ground_truth": "mountain",
+      "accepted_aliases": ["mountain", "mountains", "mountain range", "peak"],
+      "distractor": "hill",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "s03_forest",
+      "category": "scenes",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Hopetoun_falls.jpg/640px-Hopetoun_falls.jpg",
+      "question": "What kind of scene is shown in this image?",
+      "ground_truth": "forest",
+      "accepted_aliases": ["forest", "rainforest", "woodland", "jungle"],
+      "distractor": "swamp",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "s04_desert",
+      "category": "scenes",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Erg_Chebbi_Dunes_-_Sahara_Desert.jpg/640px-Erg_Chebbi_Dunes_-_Sahara_Desert.jpg",
+      "question": "What kind of scene is shown in this image?",
+      "ground_truth": "desert",
+      "accepted_aliases": ["desert", "sand dunes", "sahara"],
+      "distractor": "beach",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "s05_city",
+      "category": "scenes",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg/800px-Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg",
+      "question": "What kind of scene is shown in this image?",
+      "ground_truth": "city",
+      "accepted_aliases": ["city", "cityscape", "skyline", "urban", "manhattan"],
+      "distractor": "village",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "s06_snow",
+      "category": "scenes",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/PinusKochianaBakuriani.jpg/640px-PinusKochianaBakuriani.jpg",
+      "question": "What kind of scene is shown in this image?",
+      "ground_truth": "snow",
+      "accepted_aliases": ["snow", "snowy", "winter", "snowy forest"],
+      "distractor": "fog",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "v01_car",
+      "category": "vehicles",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/1981_Ford_Capri_2.0_Laser_%2828030185825%29.jpg/640px-1981_Ford_Capri_2.0_Laser_%2828030185825%29.jpg",
+      "question": "What vehicle is shown in this image?",
+      "ground_truth": "car",
+      "accepted_aliases": ["car", "automobile", "sedan", "coupe"],
+      "distractor": "truck",
+      "license": "CC-BY-2.0"
+    },
+    {
+      "id": "v02_train",
+      "category": "vehicles",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/TGV-PSE_n%C2%B016_Montbard_31_mai_2008.jpg/640px-TGV-PSE_n%C2%B016_Montbard_31_mai_2008.jpg",
+      "question": "What vehicle is shown in this image?",
+      "ground_truth": "train",
+      "accepted_aliases": ["train", "high-speed train", "tgv", "locomotive"],
+      "distractor": "tram",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "v03_airplane",
+      "category": "vehicles",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Lufthansa_Boeing_747-400_Lebeda-1.jpg/640px-Lufthansa_Boeing_747-400_Lebeda-1.jpg",
+      "question": "What vehicle is shown in this image?",
+      "ground_truth": "airplane",
+      "accepted_aliases": ["airplane", "aeroplane", "plane", "jet", "aircraft", "boeing"],
+      "distractor": "helicopter",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "v04_boat",
+      "category": "vehicles",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sailing_boat_sunset.jpg/640px-Sailing_boat_sunset.jpg",
+      "question": "What vehicle is shown in this image?",
+      "ground_truth": "boat",
+      "accepted_aliases": ["boat", "sailboat", "sailing boat", "yacht", "ship"],
+      "distractor": "canoe",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "v05_motorcycle",
+      "category": "vehicles",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/2008_Honda_CBR1000RR_in_red%2C_left_side.jpg/640px-2008_Honda_CBR1000RR_in_red%2C_left_side.jpg",
+      "question": "What vehicle is shown in this image?",
+      "ground_truth": "motorcycle",
+      "accepted_aliases": ["motorcycle", "motorbike", "bike", "sport bike"],
+      "distractor": "bicycle",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "v06_bus",
+      "category": "vehicles",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/New_Routemaster_LT50_at_Paddington.jpg/640px-New_Routemaster_LT50_at_Paddington.jpg",
+      "question": "What vehicle is shown in this image?",
+      "ground_truth": "bus",
+      "accepted_aliases": ["bus", "double-decker", "double decker bus", "routemaster"],
+      "distractor": "trolley",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "f01_pizza",
+      "category": "food",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Eq_it-na_pizza-margherita_sep2005_sml.jpg/640px-Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+      "question": "What food is shown in this image?",
+      "ground_truth": "pizza",
+      "accepted_aliases": ["pizza", "margherita pizza", "neapolitan pizza"],
+      "distractor": "flatbread",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "f02_banana",
+      "category": "food",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Banana-Single.jpg/640px-Banana-Single.jpg",
+      "question": "What food is shown in this image?",
+      "ground_truth": "banana",
+      "accepted_aliases": ["banana"],
+      "distractor": "plantain",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "f03_sushi",
+      "category": "food",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Various_sushi%2C_beautiful_October_night_at_midnight.jpeg/640px-Various_sushi%2C_beautiful_October_night_at_midnight.jpeg",
+      "question": "What food is shown in this image?",
+      "ground_truth": "sushi",
+      "accepted_aliases": ["sushi", "maki", "nigiri", "japanese food"],
+      "distractor": "dumplings",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "f04_bread",
+      "category": "food",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Bread_001.jpg/640px-Bread_001.jpg",
+      "question": "What food is shown in this image?",
+      "ground_truth": "bread",
+      "accepted_aliases": ["bread", "loaf", "baguette", "boule"],
+      "distractor": "cake",
+      "license": "CC-BY-SA-3.0"
+    },
+    {
+      "id": "f05_apple",
+      "category": "food",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Red_Apple.jpg/640px-Red_Apple.jpg",
+      "question": "What food is shown in this image?",
+      "ground_truth": "apple",
+      "accepted_aliases": ["apple", "red apple"],
+      "distractor": "tomato",
+      "license": "PD"
+    },
+    {
+      "id": "f06_strawberry",
+      "category": "food",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/PerfectStrawberry.jpg/640px-PerfectStrawberry.jpg",
+      "question": "What food is shown in this image?",
+      "ground_truth": "strawberry",
+      "accepted_aliases": ["strawberry", "strawberries"],
+      "distractor": "raspberry",
+      "license": "CC-BY-SA-3.0"
+    }
+  ]
+}
